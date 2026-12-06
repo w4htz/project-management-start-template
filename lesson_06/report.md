@@ -3,7 +3,7 @@
 
 ## Ссылки
 - **Репозиторий:** https://github.com/[твой-логин-github]/project-management
-- **Проект:** https://bitrix24.ru[ID-твоей-группы]/
+- **Проект:** https://bitrix24.rubbkLafDEzAaX6iPZq0ht/edit
 Север — запуск интернет-магазина.
 
 - **Источник требований:** https://bitrix24.ru
@@ -18,9 +18,9 @@
 - **Бриф:** https://bitrix24.ru
 «Бриф проверки резервирования — подготовка данных».
 
-- **Канбан:** https://bitrix24.ru[ID-твоей-группы]/tasks/
-- **Календарь:** https://bitrix24.ru[ID-твоей-группы]/tasks/
-- **Гант или план:** https://bitrix24.ru[ID-твоей-группы]/tasks/
+- **Канбан:** https://bitrix24.rubbkLafDEzAaX6iPZq0ht/edit/tasks/
+- **Календарь:** https://bitrix24.ru[bbkLafDEzAaX6iPZq0ht/edit/tasks/
+- **Гант или план:** https://bitrix24.rubbkLafDEzAaX6iPZq0ht/edit/tasks/
 Все три представления открываются из раздела задач проекта. В верхней панели нужно выбрать вкладку «Канбан», «Календарь» или «Гант».
 
 - **Обсуждение задачи В:** https://bitrix24.ru
